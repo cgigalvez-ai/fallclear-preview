@@ -1,4 +1,4 @@
 Vista previa de FallClear
-Fuente: cgigalvez-ai/fallclear-master, rama fix/g31-33-figura, commit 15c09a5
+Fuente: cgigalvez-ai/fallclear-master, rama fix/g31-33-figura, commit d02c2e3
 Generada: 29/11/2026
 No usar para trabajos reales.
