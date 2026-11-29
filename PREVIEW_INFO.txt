@@ -1,4 +1,4 @@
 Vista previa de FallClear
-Fuente: cgigalvez-ai/fallclear-master, rama feature/v1.40-admin, commit a022cb7
+Fuente: cgigalvez-ai/fallclear-master, rama feature/v1.40-admin, commit a8997b1
 Generada: 29/11/2026
 No usar para trabajos reales.
