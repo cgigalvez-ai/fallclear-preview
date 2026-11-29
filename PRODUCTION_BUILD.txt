@@ -1,0 +1,5 @@
+FallClear - Production Build
+© 2026 FallClear. Todos los derechos reservados.
+
+Versión destinada a publicación. La lógica JavaScript principal se distribuye en archivos protegidos/minificados sin mapas de fuente.
+Conservar la versión MASTER para futuras modificaciones.
