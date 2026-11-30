@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
 Etiqueta: v1.42 — Cálculos con inicio de sesión
-Commit fuente (fallclear-master): 2341280
+Commit fuente (fallclear-master): 12bd377
