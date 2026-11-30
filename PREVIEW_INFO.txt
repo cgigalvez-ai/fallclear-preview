@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.41 — Líneas de Vida Horizontal (ajustes)
-Commit fuente (fallclear-master): 691d92a
+Etiqueta: v1.41 — Líneas de Vida Horizontal (ajustes 22-31)
+Commit fuente (fallclear-master): 6126c33
