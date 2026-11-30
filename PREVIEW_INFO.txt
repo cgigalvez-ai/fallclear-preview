@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.42 — 18 cálculos con líneas horizontales
-Commit fuente (fallclear-master): 6c857a6
+Etiqueta: v1.42 — 19 cálculos
+Commit fuente (fallclear-master): fa7456d
