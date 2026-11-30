@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.42 Fase A — Sección Cálculos
-Commit fuente (fallclear-master): c82bf24
+Etiqueta: v1.42 Fase A — Sección Cálculos y menú móvil
+Commit fuente (fallclear-master): e65a0b0
