@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.41 — Líneas de Vida Horizontal (botones mantenidos)
-Commit fuente (fallclear-master): 51e3bd7
+Etiqueta: v1.41 — Líneas de Vida Horizontal (PDF 2 páginas)
+Commit fuente (fallclear-master): 5249ce7
