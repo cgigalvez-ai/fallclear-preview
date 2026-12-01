@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
 Etiqueta: v1.43 — Auditoría de Cálculos
-Commit fuente (fallclear-master): 068d34d
+Commit fuente (fallclear-master): 86afb5a
