@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.44 — Cálculo "Diseño de línea de vida horizontal (cable)", ajustes tras revisión MSA (sobre la v1.43 publicada)
-Commit fuente (fallclear-master): 6910489 (rama feature/calculo-24-lvh-v143)
+Etiqueta: v1.44 — Cálculos de líneas horizontales: diseño (usuarios separados, fricción, rigidez de postes, PDF) y Carga sobre postes (sobre la v1.43 publicada)
+Commit fuente (fallclear-master): aa956c2 (rama feature/calculo-24-lvh-v143)
