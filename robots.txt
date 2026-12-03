@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /manuales/
+Disallow: /fallclear-preview/

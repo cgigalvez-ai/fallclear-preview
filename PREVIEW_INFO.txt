@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.44 — Cálculos de líneas horizontales: diseño (usuarios separados, fricción, rigidez de postes, PDF) y Carga sobre postes (sobre la v1.43 publicada)
-Commit fuente (fallclear-master): aa956c2 (rama feature/calculo-24-lvh-v143)
+Etiqueta: v1.45 — Pestaña Normativa: manuales del fabricante y norma Z359.0 (sobre la v1.44 publicada)
+Commit fuente (fallclear-master): e54ace7 (rama v1.45-normativa)
