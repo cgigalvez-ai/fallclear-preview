@@ -1,3 +1,3 @@
 FallClear VISTA PREVIA
-Etiqueta: v1.45 — Pestaña Normativa: manuales del fabricante y norma Z359.0 (sobre la v1.44 publicada)
-Commit fuente (fallclear-master): 2de5d90 (rama v1.45-normativa)
+Etiqueta: v1.46 — 3M DBI-SALA SMART-LOCK en Autorretráctiles (Gráficos 47–49) y su manual en Normativa (sobre la v1.45 publicada)
+Commit fuente (fallclear-master): ed902d0 (rama v1.46-smartlock)
